@@ -1,0 +1,108 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #50769d;
+    color: #333;
+}
+
+/* Navbar */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    padding: 15px 40px;
+    background:linear-gradient(to right, #3b82f6, #25ebd1);
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.navbar a {
+    margin: 0 10px;
+    text-decoration: none;
+    color: #333;
+}
+
+.logo {
+    font-size: 22px;
+    font-weight: bold;
+    color: rgb(46, 240, 247);
+}
+
+/* Buttons */
+.btn {
+    padding: 8px 15px;
+    border: none;
+    background: #e5e7eb;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+.primary {
+    background: #4566ad;
+    color: white;
+}
+
+/* Hero */
+.hero {
+    text-align: center;
+    padding: 80px 20px;
+    background: linear-gradient(to right, #25ebd1, #3b82f6);
+    color: white;
+}
+
+.hero h1 {
+    font-size: 36px;
+    margin-bottom: 15px;
+}
+
+/* Features */
+.features {
+    display: flex;
+    justify-content: space-around;
+    padding: 50px 20px;
+}
+
+.feature {
+    width: 25%;
+    background: white;
+    padding: 20px;
+    text-align: center;
+    border-radius: 8px;
+}
+
+/* Pricing */
+.pricing {
+    text-align: center;
+    padding: 50px 20px;
+}
+
+.plans {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+.plan {
+    background: white;
+    padding: 20px;
+    width: 200px;
+    border-radius: 8px;
+}
+
+.highlight {
+    border: 2px solid #2563eb;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 15px;
+    background: #111827;
+    color: white;
+}
+
+
+css
